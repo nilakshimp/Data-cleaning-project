@@ -1,0 +1,120 @@
+{
+  "before_cleaning": {
+    "rows": 1200,
+    "columns": 14,
+    "column_names": [
+      "OrderID",
+      "Date",
+      "CustomerID",
+      "Product",
+      "Quantity",
+      "UnitPrice",
+      "ShippingAddress",
+      "PaymentMethod",
+      "OrderStatus",
+      "TrackingNumber",
+      "ItemsInCart",
+      "CouponCode",
+      "ReferralSource",
+      "TotalPrice"
+    ],
+    "data_types": {
+      "OrderID": "object",
+      "Date": "datetime64[ns]",
+      "CustomerID": "object",
+      "Product": "object",
+      "Quantity": "int64",
+      "UnitPrice": "float64",
+      "ShippingAddress": "object",
+      "PaymentMethod": "object",
+      "OrderStatus": "object",
+      "TrackingNumber": "object",
+      "ItemsInCart": "int64",
+      "CouponCode": "object",
+      "ReferralSource": "object",
+      "TotalPrice": "float64"
+    },
+    "missing_values": {
+      "OrderID": 0,
+      "Date": 0,
+      "CustomerID": 0,
+      "Product": 0,
+      "Quantity": 0,
+      "UnitPrice": 0,
+      "ShippingAddress": 0,
+      "PaymentMethod": 0,
+      "OrderStatus": 0,
+      "TrackingNumber": 0,
+      "ItemsInCart": 0,
+      "CouponCode": 309,
+      "ReferralSource": 0,
+      "TotalPrice": 0
+    },
+    "duplicate_rows": 0,
+    "duplicate_order_ids": 0,
+    "duplicate_order_id_values": 0,
+    "duplicate_tracking_numbers": 0,
+    "invalid_dates": 0,
+    "date_min": "2023-01-01",
+    "date_max": "2025-06-30",
+    "invalid_numeric_values": {
+      "Quantity": 0,
+      "UnitPrice": 0,
+      "ItemsInCart": 0,
+      "TotalPrice": 0
+    },
+    "nonpositive_numeric_values": {
+      "Quantity": 0,
+      "UnitPrice": 0,
+      "ItemsInCart": 0,
+      "TotalPrice": 0
+    },
+    "noninteger_counts": {
+      "Quantity": 0,
+      "ItemsInCart": 0
+    },
+    "total_price_mismatches": 0,
+    "id_format_issues": {},
+    "whitespace_issues": {
+      "OrderID": 0,
+      "CustomerID": 0,
+      "Product": 0,
+      "ShippingAddress": 0,
+      "PaymentMethod": 0,
+      "OrderStatus": 0,
+      "TrackingNumber": 0,
+      "CouponCode": 0,
+      "ReferralSource": 0
+    },
+    "inconsistent_text_groups": {
+      "OrderID": 0,
+      "CustomerID": 0,
+      "Product": 0,
+      "ShippingAddress": 0,
+      "PaymentMethod": 0,
+      "OrderStatus": 0,
+      "TrackingNumber": 0,
+      "CouponCode": 0,
+      "ReferralSource": 0
+    }
+  },
+  "cleaning_operations": {
+    "coupon_codes_filled_as_no_coupon": 309,
+    "exact_duplicate_rows_removed": 0,
+    "duplicate_order_id_rows_removed": 0,
+    "total_prices_recalculated": 0,
+    "date_output_format": "YYYY-MM-DD",
+    "currency_precision": "2 decimal places"
+  },
+  "after_cleaning": {
+    "rows": 1200,
+    "missing_values_remaining": 0,
+    "duplicate_rows_remaining": 0,
+    "duplicate_order_ids_remaining": 0,
+    "duplicate_tracking_numbers_remaining": 0,
+    "invalid_dates_remaining": 0,
+    "id_format_issues_remaining": {},
+    "invalid_categories_remaining": {},
+    "total_price_mismatches_remaining": 0
+  }
+}
